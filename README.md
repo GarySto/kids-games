@@ -68,3 +68,7 @@ The spelling words are the statutory lists from the National Curriculum in Engla
 ## Credit
 
 Built by [Gary Stow](https://garystow.co.uk/) with [Claude](https://claude.ai), for Bell and La La. MIT licence: use it however you like. If you share your version, a link back to [garystow.co.uk/kids-games](https://garystow.co.uk/kids-games/) is appreciated, and I'd love to see it on [LinkedIn](https://linkedin.com/in/garystow).
+
+## Support
+
+The games are free, with no ads and no tracking, and always will be. Parents: if your family enjoys them, a small tip at **[ko-fi.com/garystow](https://ko-fi.com/garystow)** helps me keep building new ones.
