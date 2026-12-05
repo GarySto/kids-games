@@ -4,7 +4,9 @@
 
 I built these for my two daughters, one aged three and one aged eight. Finding games they could enjoy at the same time was surprisingly hard when one is learning her colours and the other is racing through her times tables, so I made some with Claude and slipped some learning into each one. Then I made the characters changeable, because every child deserves to see themselves in the game.
 
-**Play it live:** [Kids Games](https://garystow.co.uk/kids-games/)
+> **These games have grown into [XP Island](https://xpisland.com/)**, a free learning island with more games, no adverts and no tracking. This repo stays as a small starter set you can download and make your own. The newer games (Punctuation Archery, Case Files and more) live on XP Island only. If there's a game you'd love for your child or class, [get in touch](https://garystow.co.uk/contact/).
+
+**Play the full set:** [XP Island](https://xpisland.com/)
 **How and why I built it:** [Why I built free learning games my daughters can play together](https://garystow.co.uk/articles/why-i-built-free-learning-games-for-my-daughters/)  
 **Set it up at home:** [Step-by-step setup guide](https://garystow.co.uk/guides/how-to-set-up-free-learning-games-for-your-kids/)
 
@@ -16,7 +18,7 @@ I built these for my two daughters, one aged three and one aged eight. Finding g
 2. Open your **Downloads** folder, right-click the ZIP, choose **Extract All**, then **Extract**.
 3. Open the new folder and double-click **index.html**. The games open in your web browser.
 
-Use **Microsoft Edge** or **Google Chrome** so your family settings carry across all the games. Or skip the download altogether and play [online](https://garystow.co.uk/kids-games/), where the **Add to this computer** button gives the games their own icon and lets them work without the internet.
+Use **Microsoft Edge** or **Google Chrome** so your family settings carry across all the games. Or skip the download altogether and play the full set [online at XP Island](https://xpisland.com/), where the **Add to this computer** button gives the games their own icon and lets them work without the internet.
 
 ## The games
 
@@ -67,7 +69,7 @@ The spelling words are the statutory lists from the National Curriculum in Engla
 
 ## Credit
 
-Built by [Gary Stow](https://garystow.co.uk/) with [Claude](https://claude.ai), for Bell and La La. MIT licence: use it however you like. If you share your version, a link back to [garystow.co.uk/kids-games](https://garystow.co.uk/kids-games/) is appreciated, and I'd love to see it on [LinkedIn](https://linkedin.com/in/garystow).
+Built by [Gary Stow](https://garystow.co.uk/) with [Claude](https://claude.ai), for Bell and La La. MIT licence: use it however you like. If you share your version, a link back to [xpisland.com](https://xpisland.com/) is appreciated, and I'd love to see it on [LinkedIn](https://linkedin.com/in/garystow).
 
 ## Support
 
